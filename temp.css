@@ -1,0 +1,137 @@
+*{
+           margin: 0;
+        } 
+        body {
+            font-family: Arial, sans-serif; 
+            background-color: #dbd4fb;
+            background-repeat: no-repeat;
+            color: #333;
+
+
+        }
+        .container {
+            max-width: 400px;
+            inset: 4px;
+            margin: 0 auto;
+            
+            padding: 20px;
+            padding-top: 20px;
+            margin-left: 430px;
+            margin-top: 100px;
+            box-shadow: 0 0 5px rgba(248, 242, 242, 0.1);
+            position: absolute;
+            width: 380px;
+            height: 420px;
+            background-color: #fcfdff;
+            border-radius: 8px;
+            overflow: hidden;
+        } 
+        .container::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 380px;
+            height: 420px;
+            background: linear-gradient(0deg, transparent, #412eef, #090909);
+            z-index: 1;
+            transform-origin: bottom right;
+            animation: animate 6s linear infinite;
+        }
+        .container::after {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 400px;
+            height: 420px;
+            background: linear-gradient(0deg, transparent, #0e060d, #030404);
+            z-index: 1;
+            transform-origin: bottom right;
+            animation: animate 6s linear infinite;
+            animation-delay: -3s;
+        }
+        
+        @keyframes animate {
+          0% {
+            transform: rotate(0deg);
+          }
+          100% {
+            transform: rotate(360deg);
+          }
+        }
+        .form{
+            position: absolute;
+            inset:4px;
+            background:#b8daf0;
+            z-index:10;
+        }
+
+        .title {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        h1 {
+            font-size: 24px;
+            background-image: linear-gradient(to right, #0455f7, #080f0f);
+      -webkit-background-clip: text;
+      -moz-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      font-weight:bolder;
+        }
+
+        .Tempicon {
+            font-size: 36px;
+            color: #1c11e8;
+        }
+
+        .group {
+            display: flex;
+            align-items: center;
+            margin-bottom: 20px;
+        }
+
+        input[type="number"] {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            outline: none;
+        }
+
+        .icon {
+            margin-left: 10px;
+            font-size: 20px;
+            color: #380ec1;
+        }
+
+        .button {
+            text-align: center;
+        }
+
+        button {
+            padding: 10px 20px;
+            background-color: #20058e;
+            color: #fff;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #19056a;
+        }
+
+        @keyframes borderAnimation {
+            0% {
+                border-color: #ccc;
+            }
+            50% {
+                border-color: #0066cc;
+            }
+            100% {
+                border-color: #ccc;
+            }
+        }
